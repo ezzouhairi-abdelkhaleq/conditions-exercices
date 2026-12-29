@@ -6,12 +6,12 @@
 heure=int(input("entre l'heure : "))
 prix=int(input("entre le prix"))
 total=0
-if heure > 6 and heure<24 :
-    total=prix*1.5
-    print(total)
-elif heure<6 and heure >0 :
-    total=prix
-    print(total)
-else:
+if heure > 24 or heure < 0  :
     print(f"arrete de travail")
+elif heure >= 20 and heure <= 6 :
+    print(prix*1.5)
+else :
+    print(prix)
+
+    
 
