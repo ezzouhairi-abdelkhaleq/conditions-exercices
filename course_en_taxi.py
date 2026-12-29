@@ -14,3 +14,4 @@ elif heure<6 and heure >0 :
     print(total)
 else:
     print(f"arrete de travail")
+
